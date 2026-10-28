@@ -52,3 +52,4 @@ Intended for use with kunkel321's 'AutoCorrect for v2' package.  Log of all auto
 2026-10-27 -- :*C:i ::I 
 2026-10-28 -- :*:guidl::guidel
 2026-10-28 << :*?:addm::adm
+2026-10-28 -- :*?:aquisi::acquisi
