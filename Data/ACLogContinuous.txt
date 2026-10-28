@@ -37,3 +37,18 @@ Intended for use with kunkel321's 'AutoCorrect for v2' package.  Log of all auto
 2026-09-24 -- :?*:kerna::kerne
 2026-09-24 << :*?C:nlcu::nclu
 2026-09-24 -- :*?:chagn::chang
+2026-10-23 -- :?C:thh::th
+2026-10-23 -- :?C:thh::th
+2026-10-23 -- :*?:blihs::blish
+2026-10-23 -- :*:desktio::deskto
+2026-10-26 -- :C1:ornl::ORNL
+2026-10-26 -- :C1:ornl::ORNL
+2026-10-26 -- :*?C:cmo::com
+2026-10-26 -- :*?:essense::essence
+2026-10-26 -- :*:ened::need
+2026-10-26 -- :?:n;t::n't
+2026-10-26 -- :*?:famila::familia
+2026-10-27 -- :*?:attachem::attachm
+2026-10-27 -- :*C:i ::I 
+2026-10-28 -- :*:guidl::guidel
+2026-10-28 << :*?:addm::adm
