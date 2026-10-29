@@ -53,3 +53,16 @@ Intended for use with kunkel321's 'AutoCorrect for v2' package.  Log of all auto
 2026-10-28 -- :*:guidl::guidel
 2026-10-28 << :*?:addm::adm
 2026-10-28 -- :*?:aquisi::acquisi
+2026-10-28 << :*?C:easr::ease
+2026-10-29 << ::tothe::to the
+2026-10-29 -- :*:personell::personnel
+2026-10-29 -- ::inthe::in the
+2026-10-29 -- :*:personell::personnel
+2026-10-29 -- :*?C:yht::yth
+2026-10-29 -- :*?:arange::arrange
+2026-10-29 -- :?:doens::does
+2026-10-29 -- :*C:i ::I 
+2026-10-29 -- :*C:fwe::few
+2026-10-29 << :*:tyo::to
+2026-10-29 -- :*:thna::than
+2026-10-29 -- :*?C:iht::ith

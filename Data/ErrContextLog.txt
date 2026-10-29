@@ -298,3 +298,6 @@ Date Y-M-D	item			context
 2026-09-24 << :*?C:yaer::year	---> of[ - [the[ - [sic[ - [lyaer] - ] < ] < ] < ] < ]ayer] - ]was] - ]responsible] - ]for] - ]the] - ]failture] - ]
 2026-09-24 << :*?C:nlcu::nclu	---> the[ - [group[ - [drive.dsvc[ < [ < [ < [ < [vsc[Enter[Enter[#Inlcu] < ]ude] - ]"V] < ]
 2026-10-28 << :*?:addm::adm		---> Addm] < ]e] < ]ded more actron] < ] < ] < ] < ] < ] < ] < ] < ] < ] < ] < ] - ]
+2026-10-28 << :*?C:easr::ease	---> Manaeg[ < [ < [gement[ - [SystemsThe go-to[ - [place for lab-wu[ < [ide[ - [policies and procedures[Enter[Key[ - [Measr] < ]
+2026-10-29 << ::tothe::to the	---> [ < [ < [trainigns[ - [ < [ < [ < [ < [ngs required to gain access tothe [ < [,gyms.] < ]
+2026-10-29 << :*:tyo::to		--->  parties[ - [ on[ - [ tyo] < ] < ]your] - ]end] - ] a] - ]Teams] - ]inc] < ]vite] - ]Many] - ]Thnaks] < ] < ] < ]
