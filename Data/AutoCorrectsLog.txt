@@ -1735,3 +1735,177 @@ YYYY-MM-DD date format. ‘<<’ indicates that Backspace was pressed right after, ‘
 2026-10-29 << :*:tyo::to
 2026-10-29 -- :*:thna::than
 2026-10-29 -- :*?C:iht::ith
+2026-10-29 -- :*?:altion::lation
+2026-10-30 -- ::thie::this
+2026-10-30 -- :*?:priviledg::privileg
+2026-11-02 -- :*?:serach::search
+2026-11-02 -- :?C:ayd::ady
+2026-11-02 -- :C:ist::it
+2026-11-02 -- :?:reis::ries
+2026-11-02 -- :*?C:mroe::more
+2026-11-02 -- :*C:i ::I 
+2026-11-02 -- :*?C:wnat::want
+2026-11-02 -- ::thie::this
+2026-11-02 -- :*?:folow::follow
+2026-11-02 -- :*?:inital::initial
+2026-11-02 -- :*C:fwe::few
+2026-11-02 -- :*?C:djh::dh
+2026-11-02 -- :?:n;t::n't
+2026-11-02 -- :?:doens::does
+2026-11-02 -- :?:doens::does
+2026-11-02 << :*?C:wokr::work
+2026-11-02 -- :*?C:.  i::.  I
+2026-11-02 -- ::.../::\[...\]
+2026-11-02 -- :*?C:ucnt::unct
+2026-11-02 -- :*C:i ::I 
+2026-11-02 -- :*:nwe::new
+2026-11-02 -- :*?:ealted::elated
+2026-11-02 -- :*:andd::and
+2026-11-02 -- :*:proceedur::procedur
+2026-11-04 -- :?:reis::ries
+2026-11-04 -- :C1:ornl::ORNL
+2026-11-04 << :C1:ornl::ORNL
+2026-11-04 -- :*?C:wokr::work
+2026-11-04 << :*?:reiv::riev
+2026-11-04 -- :*?C:tghe::the
+2026-11-04 -- :*?:heirarch::hierarch
+2026-11-04 -- :?C:thh::th
+2026-11-05 -- :*?C:.  i::.  I
+2026-11-05 -- :?:addres::address
+2026-11-05 -- :*?C:siad::said
+2026-11-05 << :*:sould::should
+2026-11-05 -- :?C:ialy::ially
+2026-11-05 -- :?C:ign::ing
+2026-11-05 -- :*C:i ::I 
+2026-11-06 -- :*?:icibl::iceabl
+2026-11-06 -- ::fro::for
+2026-11-06 -- :*?:ealted::elated
+2026-11-06 -- :*?C:.  a::.  A
+2026-11-06 -- :*?C:.  a::.  A
+2026-11-06 << :*:aroud::around
+2026-11-06 -- :*:recie::recei
+2026-11-06 -- :?C:ign::ing
+2026-11-06 -- :*?:ferec::ferenc
+2026-11-06 -- :*C:i ::I 
+2026-11-06 -- :*?:tiviat::tivat
+2026-11-06 -- :*?:persue::pursue
+2026-11-09 -- :*C:i ::I 
+2026-11-09 -- :?C:teh::the
+2026-11-09 -- :*:todya::today
+2026-11-09 -- :*?C:yht::yth
+2026-11-09 -- :*?:altion::lation
+2026-11-09 -- ::fro::for
+2026-11-09 -- :*?:persue::pursue
+2026-11-09 -- :?C:hthe::h the
+2026-11-09 -- :?:adn::and
+2026-11-09 -- :*?:offical::official
+2026-11-09 -- :*?C:nlcu::nclu
+2026-11-09 -- :*:enought::enough
+2026-11-09 -- :*?:useing::using
+2026-11-09 -- :*?C:.  a::.  A
+2026-11-09 << :*:tthe::the
+2026-11-09 << :*?:ceing::cing
+2026-11-09 -- :*C:i ::I 
+2026-11-09 << :*?:anbd::and
+2026-11-09 -- :*C:i ::I 
+2026-11-09 -- :*?:assoca::associa
+2026-11-09 << :*?:definte::definite
+2026-11-10 -- :*:tthe::the
+2026-11-10 -- :C:iss::is
+2026-11-10 -- :*:sould::should
+2026-11-10 -- :*?C:sgin::sign
+2026-11-11 -- :?:doens::does
+2026-11-11 -- :*?C:.  w::.  W
+2026-11-11 -- :?C:ayt::ay
+2026-11-11 -- :*?:cualr::cular
+2026-11-11 -- :*?:cualr::cular
+2026-11-11 -- :*?:eperat::eparat
+2026-11-11 << :*?C:tuer::teur
+2026-11-11 -- :?C:gthe::g the
+2026-11-11 -- :*?:edein::edien
+2026-11-11 -- :C:iss::is
+2026-11-11 -- :*:cacus::caucus
+2026-11-11 -- :?:adn::and
+2026-11-11 << :*?:igth::ight
+2026-11-11 -- :*:nwe::new
+2026-11-11 -- :*:everyting::everything
+2026-11-11 -- :*?:ridgid::rigid
+2026-11-11 -- :*?:cualr::cular
+2026-11-11 -- :*?:cualr::cular
+2026-11-12 << :?:ativs::atives
+2026-11-12 -- :*C:i ::I 
+2026-11-12 -- ::agains::against
+2026-11-12 -- :?C:nig::ing
+2026-11-12 -- :*?:indend::intend
+2026-11-12 -- :*:temperture::temperature
+2026-11-12 -- :*?:eallt::ealt
+2026-11-12 -- :*C:i ::I 
+2026-11-12 -- :*C:i ::I 
+2026-11-12 -- :*?C:tgha::tha
+2026-11-12 -- ::cant::can't
+2026-11-12 -- :*?:exisit::exist
+2026-11-12 << :?C:fthe::f the
+2026-11-12 -- :*?:exisit::exist
+2026-11-12 -- :*?:patab::patib
+2026-11-12 << :*:tthe::the
+2026-11-12 -- :*:thge::the
+2026-11-12 -- :*?C:eyu::ey
+2026-11-12 -- :*?:meing::ming
+2026-11-12 -- :*:shoudl::should
+2026-11-12 << :*?:botton::button
+2026-11-12 -- :*?:tempalt::templat
+2026-11-13 << :*:transferin::transferrin
+2026-11-16 -- :*?:porble::proble
+2026-11-16 -- :*?:iwth::with
+2026-11-16 -- :*C:wsa::was
+2026-11-16 -- :*?C:hcih::hich
+2026-11-16 -- :*?:peice::piece
+2026-11-16 -- :C1:ornl::ORNL
+2026-11-16 << ::t he::the
+2026-11-16 -- :*:celcius::Celsius
+2026-11-17 << :*?:oepra::opera
+2026-11-17 -- :*:erati::errati
+2026-11-17 -- :*?:conect::connect
+2026-11-17 -- :*?:eeen::een
+2026-11-18 -- :*?:metn::ment
+2026-11-18 -- :*?C:cna::can
+2026-11-18 -- :*?C:sgin::sign
+2026-11-19 << :*:sould::should
+2026-11-19 -- :*:unkow::unknow
+2026-11-19 -- :*?C:nlcu::nclu
+2026-11-19 -- :*?:ealted::elated
+2026-11-19 << ::withing::within
+2026-11-19 << :*?C:ytou::you
+2026-11-19 << :*?:ruy::ury
+2026-11-20 -- :*?C:cja::cha
+2026-11-20 -- :*:itr::it
+2026-11-24 -- :*C:i ::I 
+2026-12-10 << :?C:fiel::file
+2026-12-10 -- :*?:ecyl::ecycl
+2026-12-14 -- :*?C:.  s::.  S
+2026-12-14 -- ::with in::within
+2026-12-14 -- :*?C:.  u::.  U
+2026-12-14 << :*?C:tyu::ty
+2026-12-14 -- :*?:meber::member
+2026-12-14 -- :*C:a an::an an
+2026-12-14 << :?C:hc::ch
+2026-12-14 -- :?:occured::occurred
+2026-12-14 -- :*?:reing::ring
+2026-12-14 << :?C:hc::ch
+2026-12-14 << ::t he::the
+2026-12-14 << :?C:andd::and
+2026-12-17 -- :*:this data::these data
+2026-12-17 -- :*:try and::try to
+2026-12-17 -- :*:thsi::this
+2026-12-18 -- :*:in stead of::instead of
+2026-12-18 -- :*?:dipend::depend
+2026-12-18 << :*:woudl::would
+2026-12-18 -- :?:adn::and
+2026-12-18 << :*?C:tuer::teur
+2026-12-21 -- :*?C:mroe::more
+2026-12-21 -- :?C:ign::ing
+2026-12-21 << :*?:tehm::them
+2026-12-28 -- :*?:rnign::rning
+2026-12-30 -- :*?C:.  s::.  S
+2026-12-30 << :*?:chagn::chang
+2026-12-30 -- :*?:nmae::name

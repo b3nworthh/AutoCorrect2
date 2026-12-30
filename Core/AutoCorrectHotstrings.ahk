@@ -7468,3 +7468,4 @@ ACitemsEndAt := A_LineNumber - 3 ; hh2 validity checks will skip lines after her
 :B0X?*:eserch::f("esearch") ; Web Freq 342.70 | Fixes 11 words 
 :B0X?*:kerna::f("kerne") ; Web Freq 23.20 | Fixes 10 words 
 :B0X?*:artipl::f("articl") ; Web Freq 357.59 | Fixes 19 words 
+:B0X:operrating::f("operating") ; Web Freq 64.05 | Fixes 1 word 

@@ -22,3 +22,10 @@
 :B0X*:t-x::f("triso-x")
 :B0X:uco::f("UCO")
 :B0X:UCO/::f("uranium oxide-carbide")
+:B0X:.../::f("\[...\]")
+:B0X:schematics/::f("
+(
+> [!tip]- Furnace Chamber Schematics
+>
+)", 0)
+::ornladmin/::.\ornl_admin
